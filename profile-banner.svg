@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Harmanpreet Singh</title>
+<desc id="desc">Full-stack developer and founder of Team Addoners. Software, systems and real-time graphics.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101828"/><stop offset="1" stop-color="#142c3a"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b5e9ed" stroke-opacity=".085"/></pattern>
+<clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect x="800" width="400" height="320" fill="url(#grid)"/>
+<circle cx="1052" cy="160" r="154" fill="#58e3ec" opacity=".04"/>
+<circle cx="1052" cy="160" r="126" fill="none" stroke="#67e8f9" stroke-opacity=".18"/>
+<circle cx="1052" cy="160" r="94" fill="none" stroke="#67e8f9" stroke-opacity=".24" stroke-dasharray="4 9"/>
+<g fill="none" stroke-width="2.5" stroke-linejoin="round">
+<path d="M914 197 965 147 1017 187 1075 100 1144 142 1188 71" stroke="#67e8f9" opacity=".76"/>
+<path d="M914 239 965 207 1017 231 1075 166 1144 190 1188 129" stroke="#818cf8" opacity=".55"/>
+<path d="M995 88 1051 56 1107 88 1107 153 1051 186 995 153Z M995 88 1051 121 1107 88 M1051 121V186" stroke="#7dd3fc" opacity=".75"/>
+</g>
+<g fill="#a5f3fc"><circle cx="965" cy="147" r="4"/><circle cx="1017" cy="187" r="4"/><circle cx="1075" cy="100" r="4"/><circle cx="1144" cy="142" r="4"/></g>
+<path d="M56 285H1144" stroke="#c7d2fe" stroke-opacity=".13"/>
+<rect x="56" y="48" width="42" height="4" rx="2" fill="url(#accent)"/>
+<text x="56" y="89" fill="#a5f3fc" font-family="Consolas,monospace" font-size="19" letter-spacing="3">DEVELOPER / FOUNDER</text>
+<text x="52" y="163" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="65" font-weight="700" letter-spacing="-2">Harmanpreet Singh</text>
+<text x="56" y="207" fill="#d0dde9" font-family="Segoe UI,Arial,sans-serif" font-size="26">Full-stack development  ·  Team Addoners</text>
+<text x="56" y="249" fill="#91aabf" font-family="Segoe UI,Arial,sans-serif" font-size="21">Software, systems and real-time graphics.</text>
+</g>
+</svg>
