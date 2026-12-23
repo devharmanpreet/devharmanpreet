@@ -13,9 +13,9 @@ I'm **Harmanpreet Singh**, a full-stack developer and founder of [Team Addoners]
 <table>
   <tr>
     <td width="50%" align="center">
-      <h2>2M+</h2>
+      <h2>3.5M+</h2>
       <b>Combined Minecraft project downloads</b><br/>
-      <sub>Across distribution platforms · reported Aug 2026</sub>
+      <sub>Across distribution platforms · reported Dec 2026</sub>
     </td>
     <td width="50%" align="center">
       <h2>2023</h2>
