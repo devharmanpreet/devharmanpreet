@@ -80,7 +80,7 @@ I'm **Harmanpreet Singh**, a full-stack developer and founder of [Team Addoners]
 
 ## Hackathons & community
 
-I enjoy turning ideas into practical prototypes at hackathons, exploring cybersecurity, developer tooling and sustainability. See my work from [Takumi Delhi](https://github.com/devharmanpreet/takumi-delhi) and [Matrix Delhi](https://github.com/devharmanpreet/matrix-delhi).
+I enjoy turning ideas into practical prototypes at hackathons, exploring cybersecurity, developer tooling and sustainability. See my work from [Takumi Delhi](https://github.com/devharmanpreet/takumi-delhi).
 
 ---
 
